@@ -1,0 +1,27 @@
+{
+  "$schema": "https://aegis.com/schema",
+  "config_store": {
+    "enabled": true,
+    "type": "postgres",
+    "config": {
+      "host": "localhost",
+      "port": "5432",
+      "user": "aegis",
+      "password": "aegis_password",
+      "db_name": "aegis",
+      "ssl_mode": "disable"
+    }
+  },
+  "logs_store": {
+    "enabled": true,
+    "type": "postgres",
+    "config": {
+      "host": "localhost",
+      "port": "5432",
+      "user": "aegis",
+      "password": "aegis_password",
+      "db_name": "aegis",
+      "ssl_mode": "disable"
+    }
+  }
+}
