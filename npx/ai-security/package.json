@@ -1,0 +1,45 @@
+{
+  "name": "@aegis-ai/ai-security",
+  "version": "0.1.1",
+  "description": "Aegis AI - the open-source, OpenAI-compatible AI gateway. Route, secure, cache, and observe LLM traffic. This package downloads the prebuilt gateway binary for your platform and runs it.",
+  "keywords": [
+    "ai",
+    "gateway",
+    "llm",
+    "openai",
+    "anthropic",
+    "proxy",
+    "guardrails",
+    "observability",
+    "aegis",
+    "aegis-ai"
+  ],
+  "homepage": "https://github.com/yashavsarmal30/aegis#readme",
+  "bugs": {
+    "url": "https://github.com/yashavsarmal30/aegis/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yashavsarmal30/aegis.git",
+    "directory": "npx/ai-security"
+  },
+  "license": "Apache-2.0",
+  "author": "Aegis AI",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "bin": {
+    "ai-security": "bin.js",
+    "aegis": "bin.js",
+    "aegis-ai": "bin.js"
+  },
+  "files": [
+    "bin.js",
+    "README.md"
+  ],
+  "type": "module",
+  "dependencies": {}
+}
