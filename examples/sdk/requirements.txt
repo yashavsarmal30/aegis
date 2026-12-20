@@ -1,0 +1,5 @@
+# The OSS examples use the aegis-ai SDK. The [openai] / [anthropic]
+# extras pull the provider client libraries that the SDK's .openai() / .anthropic()
+# helpers wrap - you do not install openai/anthropic yourself.
+aegis-ai[openai,anthropic]>=2.4.0
+httpx
